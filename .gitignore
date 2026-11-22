@@ -1,0 +1,23 @@
+# Ren'Py compiled bytecode, cache, saves, and runtime logs
+*.rpyc
+*.rpymc
+*.rpyb
+SatuPutaranLagi/game/cache/
+SatuPutaranLagi/game/saves/
+SatuPutaranLagi/log.txt
+SatuPutaranLagi/traceback.txt
+SatuPutaranLagi/errors.txt
+
+# Raw downloaded asset packs, PSD sources, previews, & staging copies
+# (All final game assets are self-contained inside SatuPutaranLagi/game/)
+assets/
+
+# Backup, temp, & OS files
+*~
+*.bak
+*.tmp
+Thumbs.db
+Desktop.ini
+.DS_Store
+__pycache__/
+*.pyc

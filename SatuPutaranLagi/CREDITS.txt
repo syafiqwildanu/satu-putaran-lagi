@@ -1,0 +1,17 @@
+SATU PUTARAN LAGI — KREDIT & LISENSI ASET
+Projek Multimedia, Universitas Sriwijaya (2026)
+
+1. Engine:
+   - Ren'Py 8.5.3 (https://www.renpy.org/)
+
+2. Sprite Karakter:
+   - Raka & Bima: "Male Sprite for Visual Novel" oleh Sutemo (https://sutemo.itch.io/male-character-sprite-for-visual-novel)
+   - Sari, Ibu, & Dinda: Ilustrasi 2D Anime Custom (digenerate dan diolah bersih untuk proyek edukasi ini)
+
+3. Latar Belakang (Backgrounds) & CG:
+   - Latar kosan, kampus, kafe, jalanan, stasiun, dan rumah kampung: Uncle Mugen / mugenjohncel (Free VN Backgrounds - ok untuk proyek komersial & non-komersial, modifikasi diizinkan)
+   - CG Ending Rahasia: Ilustrasi 2D Anime Custom
+
+4. Audio:
+   - Musik Latar (BGM): OpenGameArt.org (Lisensi CC0 Public Domain — termasuk Emotional Piano Loop, Emotional Piano 2, Bedazzled, Post Apocalyptic Wastelands oleh Juhani Junkala, Synthwave/Casual Loop)
+   - Efek Suara (SFX): Kenney Interface Sounds (CC0 Public Domain — https://kenney.nl) & efek suara sintetis tambahan (slot, jackpot, detak jantung, ketukan pintu, nada dering, getar)
