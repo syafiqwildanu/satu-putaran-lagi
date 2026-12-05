@@ -7,6 +7,7 @@ SatuPutaranLagi/game/saves/
 SatuPutaranLagi/log.txt
 SatuPutaranLagi/traceback.txt
 SatuPutaranLagi/errors.txt
+*-dists/
 
 # Raw downloaded asset packs, PSD sources, previews, & staging copies
 # (All final game assets are self-contained inside SatuPutaranLagi/game/)

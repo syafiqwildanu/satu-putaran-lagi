@@ -172,9 +172,9 @@ screen codex_content_body():
                     if unlocked:
                         hbox:
                             spacing 14
-                            text entry["title"] size 28 bold True color "#ffd478"
-                            text ("[" + entry["cat"] + "]") size 20 color "#60a5fa" yalign 0.5
-                        text entry["body"] size 22 color "#e2e8f0"
+                            text entry["title"] substitute False size 28 bold True color "#ffd478"
+                            text ("[" + entry["cat"] + "]") substitute False size 20 color "#60a5fa" yalign 0.5
+                        text entry["body"] substitute False size 22 color "#e2e8f0"
                     else:
                         text "🔒 ??? (Belum Terbuka)" size 26 bold True color "#64748b"
                         text "Kategori: [entry['cat']] — Lanjutkan cerita untuk membuka fakta ini." size 20 color "#64748b"
